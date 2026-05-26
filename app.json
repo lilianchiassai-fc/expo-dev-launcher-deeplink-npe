@@ -3,6 +3,7 @@
     "name": "expo-dev-launcher-deeplink-npe",
     "slug": "expo-dev-launcher-deeplink-npe",
     "version": "1.0.0",
+    "scheme": "myapp",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
